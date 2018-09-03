@@ -1,3 +1,3 @@
-### Welcome to the Wiki!
+# Welcome to the Wiki!
 
 _More stuff to come soon..._
