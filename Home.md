@@ -1,3 +1,3 @@
 # Welcome to the Wiki!
 
-_More stuff to come soon..._
+Välkommen! I sidomenyn kan ni finna ett handplock av några projekt jag arbetat med under åren!
