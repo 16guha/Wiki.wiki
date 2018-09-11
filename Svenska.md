@@ -1,0 +1,1 @@
+I Ettan fick vi börja med att göra en bokanalys. Jag valde "Den store Gatsby" av F. Scott Fitzgerald då och valde att lägga ut det här eftersom det är en av de stora projekten vi gjorde i ettan. [Här](https://github.com/16guha/Wiki/blob/master/Den%20store%20Gatsby.pdf) finner ni den texten!
