@@ -1,0 +1,1 @@
+Denna fallstudie gjorde vi i grupp i tvåan på gymnasiet. Den skulle röra ett antal områden, och jag blev tilldelad den ekonomiska delen av projektet. [Här](https://github.com/16guha/Wiki/blob/master/Fallstudie%20i%20H%C3%B6ghastighetst%C3%A5g%20-%20Sammanst%C3%A4llning.pdf) finner ni den, och för att hitta min del är det bara att scrolla ner till delen "ekonomi".
