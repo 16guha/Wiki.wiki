@@ -1,0 +1,1 @@
+Genomgående genom hela kursen skulle vi skriva en uppsats inom olika teman vi arbetade med under kursen. Helheten blev ett väldigt stort projekt, och är nog det störta projektet jag gjorde i tvåan, vilket också är anledningen till varför jag valt att lägga upp den. [Här](https://github.com/16guha/Wiki/blob/master/Religonsuppsatts.pdf) finner ni den!
